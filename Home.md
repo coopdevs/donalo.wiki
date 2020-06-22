@@ -1,0 +1,1 @@
+This wiki contains the extra bits that were customized on top of a forked vanilla Sharetribe to fit Donalo's needs. You have a detailed explanation for each of these in the pages listed in this wiki's sidebar.
